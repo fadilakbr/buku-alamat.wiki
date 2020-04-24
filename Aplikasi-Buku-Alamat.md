@@ -1,0 +1,5 @@
+### APLIKASI BUKU ALAMAT
+1. BUAT FOLDER buku-alamat via cmd/terminal ng new buku-alamat jika sudah tunggu selesai dan ng serve memanggil localhost:4200
+1. buka localhost:4200 dan coding menggunakan Visual Studio Code
+1. buka cmd /terminal ketik ng add @angular/material membuat choose theme dan bisa memilih warna
+1. coding intinya dan ini hasilnya pada setiap coding
